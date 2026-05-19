@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discord Cache Viewer</title>
+  <meta name="description" content="Browse, view and save images, GIFs and videos from your Discord desktop cache. Free, open source, and completely offline.">
+  <meta property="og:title" content="Discord Cache Viewer">
+  <meta property="og:description" content="Browse, view and save images, GIFs and videos from your Discord desktop cache.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ── Nav ─────────────────────────────────────────────────────────────── -->
+  <nav class="nav">
+    <div class="nav-inner container">
+      <div class="nav-brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2z"/>
+        </svg>
+        Discord Cache Viewer
+      </div>
+      <a class="nav-github" href="https://github.com/James-o-Howson/discord-cache-viewer" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+        </svg>
+        GitHub
+      </a>
+    </div>
+  </nav>
+
+  <!-- ── Hero ─────────────────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">Free &amp; Open Source</div>
+        <h1>Browse your Discord media.<br>Keep what matters.</h1>
+        <p class="hero-sub">A fast, offline gallery for everything Discord has cached on your PC — images, GIFs and videos, all in one place.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://github.com/James-o-Howson/discord-cache-viewer/releases/latest" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+            </svg>
+            Download for Windows
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/James-o-Howson/discord-cache-viewer" target="_blank" rel="noopener">
+            View on GitHub
+          </a>
+        </div>
+        <p class="hero-meta">v1.0.0 · Windows · MIT License</p>
+      </div>
+      <div class="hero-screenshot">
+        <!-- Add your screenshot: docs/assets/screenshots/gallery.png -->
+        <div class="screenshot-placeholder" aria-label="App screenshot placeholder">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor" opacity="0.3" aria-hidden="true">
+            <path d="M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2z"/>
+          </svg>
+          <span>Screenshot coming soon</span>
+        </div>
+        <!--
+          Once you have a screenshot, replace the placeholder above with:
+          <img src="assets/screenshots/gallery.png" alt="Discord Cache Viewer gallery view" />
+        -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Features ──────────────────────────────────────────────────────────── -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-label">Features</div>
+      <h2>Everything you need to manage your cache</h2>
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/>
+            </svg>
+          </div>
+          <h3>Gallery view</h3>
+          <p>A responsive thumbnail grid showing all cached images, GIFs and videos sorted by most recent.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M10 18h4v-2h-4v2zM3 6v2h18V6H3zm3 7h12v-2H6v2z"/>
+            </svg>
+          </div>
+          <h3>Smart filtering</h3>
+          <p>Filter by Images, GIFs or Videos with live counts — find exactly what you're looking for instantly.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon fav-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </div>
+          <h3>Favourites &amp; backup</h3>
+          <p>Star items to save them. Favourites are automatically backed up so they survive Discord clearing its cache.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </div>
+          <h3>Categories</h3>
+          <p>Organise your favourites into named categories — memes, wallpapers, whatever works for you.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+            </svg>
+          </div>
+          <h3>Save files</h3>
+          <p>Export any cached file to disk with the correct file extension — JPEG, PNG, GIF, WebP, WebM or MP4.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20 5H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm-9 3h2v2h-2V8zm0 4h2v4h-2v-4zM7 8h2v2H7V8zm0 4h2v4H7v-4zm10 4h-6v-2h6v2zm0-4h-2v-2h2v2z"/>
+            </svg>
+          </div>
+          <h3>Keyboard shortcuts</h3>
+          <p>Full keyboard navigation — arrow keys to browse, Esc to close, shortcuts for every action.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── How it works ───────────────────────────────────────────────────────── -->
+  <section class="how" id="how-it-works">
+    <div class="container">
+      <div class="section-label">How it works</div>
+      <h2>Up and running in seconds</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-body">
+            <h3>Open your cache folder</h3>
+            <p>Click <strong>Browse…</strong> and select your Discord <code>Cache_Data</code> folder, or let the app find it automatically.</p>
+          </div>
+        </div>
+        <div class="step-arrow" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M10 17l5-5-5-5v10z"/></svg>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-body">
+            <h3>Browse the gallery</h3>
+            <p>All your cached images, GIFs and videos appear in a thumbnail grid. Click any item to preview it full-size.</p>
+          </div>
+        </div>
+        <div class="step-arrow" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M10 17l5-5-5-5v10z"/></svg>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-body">
+            <h3>Save or favourite</h3>
+            <p>Download any file to keep it, or star it as a favourite — it'll be backed up automatically for later.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Download ───────────────────────────────────────────────────────────── -->
+  <section class="download" id="download">
+    <div class="container">
+      <div class="section-label">Download</div>
+      <h2>Get Discord Cache Viewer</h2>
+      <p class="download-sub">Free to download. No account required.</p>
+      <div class="download-cards">
+
+        <div class="download-card download-card--active">
+          <div class="download-platform">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/>
+            </svg>
+            Windows
+          </div>
+          <p>Includes a standard installer with Start Menu and desktop shortcut.</p>
+          <a class="btn btn-primary" href="https://github.com/James-o-Howson/discord-cache-viewer/releases/latest" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+            </svg>
+            Download Installer
+          </a>
+          <span class="download-version">v1.0.0 · 64-bit</span>
+        </div>
+
+        <div class="download-card download-card--soon">
+          <div class="download-platform">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+            </svg>
+            macOS
+          </div>
+          <p>macOS support is planned for a future release.</p>
+          <span class="badge-soon">Coming soon</span>
+        </div>
+
+        <div class="download-card download-card--soon">
+          <div class="download-platform">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.544-.147.201-.172.492-.068.716.104.224.336.41.52.55.506.376 1.082.437 1.61.368.54-.07 1.064-.225 1.566-.4 1.43-.534 2.866-1.355 3.757-1.6.085-.024.17-.035.254-.035.248 0 .484.11.668.28a.424.424 0 00.193.096c.28.12.574.19.876.19.596 0 1.208-.172 1.68-.59.424-.376.64-.91.696-1.464.052-.532-.027-1.124-.148-1.636-.163-.697-.467-1.294-.76-1.87-.146-.284-.288-.578-.41-.893a4.988 4.988 0 01-.26-1.063c-.034-.336.008-.658.098-.975.338.018.649.082.922.192.596.241 1.046.636 1.38 1.166.342.538.545 1.186.692 1.872.147.686.24 1.395.36 2.065.12.67.293 1.306.625 1.832.332.525.84.947 1.598 1.09.756.142 1.55-.002 2.175-.49.63-.492.946-1.286 1.005-2.112.051-.72-.1-1.487-.38-2.143-.281-.658-.692-1.225-1.147-1.704.04-.016.08-.032.12-.05.41-.186.77-.41 1.074-.666.317-.262.574-.548.742-.86.168-.312.243-.65.223-.99-.017-.336-.144-.661-.337-.931a2.48 2.48 0 00-.777-.723 3.62 3.62 0 00-.972-.392c-.336-.082-.66-.117-.958-.105-.294.012-.554.076-.779.18a2.42 2.42 0 00-.565.374 3.56 3.56 0 00-.41.5 5.29 5.29 0 00-.313.618 8.3 8.3 0 00-.225.713c-.14.507-.237 1.065-.34 1.609-.15.793-.319 1.557-.61 2.14-.28.574-.674 1.004-1.222 1.128a1.55 1.55 0 01-.443.02c-.284-.04-.55-.16-.78-.35-.23-.187-.42-.436-.56-.726a3.51 3.51 0 01-.268-.996c-.037-.356-.02-.717.024-1.067.13-1.034.49-2.023.854-2.957.358-.925.716-1.8.886-2.7.076-.41.103-.83.044-1.24C15.9 1.073 14.203 0 12.504 0z"/>
+            </svg>
+            Linux
+          </div>
+          <p>Linux support is planned for a future release.</p>
+          <span class="badge-soon">Coming soon</span>
+        </div>
+
+      </div>
+      <p class="source-link">
+        Prefer to build from source?
+        <a href="https://github.com/James-o-Howson/discord-cache-viewer#building-from-source" target="_blank" rel="noopener">See the instructions on GitHub →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Donate ─────────────────────────────────────────────────────────────── -->
+  <section class="donate" id="donate">
+    <div class="container donate-inner">
+      <div class="donate-text">
+        <h2>Support the project</h2>
+        <p>Discord Cache Viewer is free and always will be. If it saved you something worth keeping, a coffee helps keep development going.</p>
+      </div>
+      <!-- Replace YOUR_KOFI_USERNAME with your Ko-fi username after signing up at ko-fi.com -->
+      <a class="btn-kofi" href="https://ko-fi.com/YOUR_KOFI_USERNAME" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 2.318.723 4.311zm6.173.478c-.928.116-1.682.028-1.682.028V7.284h1.77s1.971.551 1.971 2.638c0 1.913-.985 2.667-2.059 3.015z"/>
+        </svg>
+        Buy me a coffee
+      </a>
+    </div>
+  </section>
+
+  <!-- ── Footer ─────────────────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Built by <a href="https://github.com/James-o-Howson" target="_blank" rel="noopener">James Howson</a></span>
+      <span class="footer-sep">·</span>
+      <span><a href="https://github.com/James-o-Howson/discord-cache-viewer/blob/master/LICENSE" target="_blank" rel="noopener">MIT License</a></span>
+      <span class="footer-sep">·</span>
+      <span><a href="https://github.com/James-o-Howson/discord-cache-viewer" target="_blank" rel="noopener">GitHub</a></span>
+      <span class="footer-sep">·</span>
+      <span>&copy; <script>document.write(new Date().getFullYear())</script> James Howson</span>
+    </div>
+  </footer>
+
+</body>
+</html>
